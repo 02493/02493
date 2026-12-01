@@ -3,9 +3,13 @@
 **Mobile-разработчик**. Создаю мобильные приложения, развиваю пет-проекты и открыт к предложениям о работе.
 
 ![badge](https://img.shields.io/badge/github-repo-blue?logo=github)
+
 ![badge](https://img.shields.io/badge/github-repo-blue?logo=github)
+
 ![badge](https://img.shields.io/badge/github-repo-blue?logo=github)
-![badge](https://img.shields.io/badge/github-repo-blue?logo=github)
+
+[![badge](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/02493/weather-forecast-app)
+
 
 #### Связаться со мной
 * **Telegram:** [@tec9shi](https://t.me)
