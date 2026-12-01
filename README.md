@@ -9,3 +9,5 @@
 
 #### Связаться со мной
 * **Telegram:** [@tec9shi](https://t.me)
+* **Gmail:** [tokareuandreu@gmail.com](mailto:tokareuandreu@gmail.com)
+* **Mail.ru:** [tokarev.andrey_23@mail.ru](mailto:tokarev.andrey_23@mail.ru)
