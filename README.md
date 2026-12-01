@@ -4,10 +4,13 @@
 
 [![badge](https://img.shields.io/badge/github-repo-blue?logo=github)]()
 
+## Android-приложение с поулчением геолокации, событий календаря и почты (Kotlin, XML, DataStore). 
 [![badge](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/02493/kotlin-userdata-app)
 
+## Android-приложение для управления умным домом на базе Ujin OS (Kotlin, Jetpack Compose, MVVM)
 [![badge](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/02493/ujin-hackathon-team)
 
+## Простое приложение прогноза погоды для Android (Kotlin, Ktor, XML) Open-Meteo API
 [![badge](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/02493/weather-forecast-app)
 
 
