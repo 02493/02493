@@ -1,16 +1,16 @@
-## Hi there 👋
+### Привет! Я Андрейц 👋
 
-<!--
-**02493/02493** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mobile-разработчик**. Создаю мобильные приложения, развиваю пет-проекты и открыт к предложениям о работе.
 
-Here are some ideas to get you started:
+<p align="left">
+  <img src="https://githubusercontent.com" alt="Kotlin" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Android" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Jetpack Compose" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Swift" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Flutter" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="Dart" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="React Native" width="40" height="40"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Связаться со мной
+* **Telegram:** [@tec9shi](https://t.me)
